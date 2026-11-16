@@ -1,11 +1,12 @@
 import { useState, useEffect, useCallback } from 'react';
-import { useFocusEffect } from '@react-navigation/native';
-import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useFocusEffect, useNavigation } from '@react-navigation/native';
+import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { COLORS, SPACING, RADIUS, TYPE, SHADOW_SOFT } from '../constants/theme';
 import { MOODS } from '../data/moods';
 import { SYMPTOMS } from '../data/symptoms';
 import { RESPONSES } from '../data/responses';
+import { SYMPTOM_MOVE, SYMPTOM_GENERIC } from '../data/symptomResponses';
 import ResponseCard from '../components/ResponseCard';
 import ScreenBackdrop from '../components/ScreenBackdrop';
 import GrowingVine from '../components/GrowingVine';
@@ -51,6 +52,7 @@ function Chips({ items, selected, onToggle }) {
 }
 
 export default function HomeScreen() {
+  const navigation = useNavigation();
   const [moods, setMoods] = useState([]);
   const [symptoms, setSymptoms] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -160,6 +162,28 @@ export default function HomeScreen() {
             {moods.map((id) => (
               <ResponseCard key={id} response={RESPONSES[id]} />
             ))}
+          </View>
+        )}
+        {symptoms.length > 0 && (
+          <View style={styles.responses}>
+            {symptoms.filter((id) => SYMPTOM_MOVE[id]).slice(0, 2).map((id) => (
+              <TouchableOpacity
+                key={id}
+                activeOpacity={0.85}
+                onPress={() => navigation.navigate('Move')}
+              >
+                <ResponseCard
+                  response={{
+                    title: SYMPTOM_MOVE[id].title,
+                    body: SYMPTOM_MOVE[id].body,
+                    suggestion: 'Open Move',
+                  }}
+                />
+              </TouchableOpacity>
+            ))}
+            {symptoms.some((id) => !SYMPTOM_MOVE[id]) && (
+              <ResponseCard response={SYMPTOM_GENERIC} />
+            )}
           </View>
         )}
       </ScrollView>
