@@ -1,57 +1,9 @@
 export const CATEGORIES = [
-  { id: 'help', title: 'When to get help', blurb: 'Signs worth talking to someone about', accent: 'terracotta' },
   { id: 'cycle', title: 'Your cycle', blurb: 'What actually happens, and why', accent: 'orchid' },
   { id: 'normal', title: "What's normal?", blurb: 'The wide range of ordinary', accent: 'blush' },
-  { id: 'conditions', title: 'Conditions', blurb: 'PCOS, endometriosis and others', accent: 'slate' },
-];
+  ];
 
 export const ARTICLES = [
-  {
-    id: 'seek-help', icon: '⚠', summary: 'Bleeding, pain and cycle changes worth an appointment',
-    cat: 'help',
-    title: 'When to speak to a doctor',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Most cycle changes are ordinary. But some things are worth getting checked, and none of them are an overreaction to raise.' },
-      { t: 'h', v: 'Consider making an appointment if' },
-      { t: 'list', v: [
-        'Bleeding is heavy enough to soak through a pad or tampon every hour for several hours',
-        'Your period regularly lasts longer than seven days',
-        'Pain stops you doing normal things, or painkillers do not touch it',
-        'You miss three or more periods in a row and are not pregnant',
-        'Your cycle changes noticeably and stays changed',
-        'You bleed between periods, after sex, or after menopause',
-        'Symptoms are affecting your work, sleep, relationships or mood',
-      ]},
-      { t: 'h', v: 'Seek urgent care if' },
-      { t: 'list', v: [
-        'Bleeding is very heavy and comes with dizziness, breathlessness or a racing heart',
-        'Sudden severe pelvic pain',
-        'Fever with pelvic pain',
-      ]},
-      { t: 'p', v: 'You do not need to justify going. "My periods have changed and I want it looked at" is a complete reason.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'being-heard', icon: '◈', summary: 'How to be believed, and what to bring',
-    cat: 'help',
-    title: 'Being taken seriously',
-    read: '2 min',
-    body: [
-      { t: 'p', v: 'Menstrual pain is under-treated. Research consistently finds delays in diagnosing conditions like endometriosis, often measured in years. If you have felt dismissed, that is a known problem, not something you imagined.' },
-      { t: 'h', v: 'Things that help' },
-      { t: 'list', v: [
-        'Bring tracked data. Dates, flow, pain levels and symptoms carry more weight than memory',
-        'Describe impact, not just pain. "I missed three days of work" lands differently to "it hurts"',
-        'Ask directly: what could be causing this, and what would rule it out?',
-        'Ask for anything declined to be noted in your records',
-        'You can request a second opinion',
-      ]},
-      { t: 'p', v: 'Lunara can show your logged history, which is often easier than trying to recall months of detail in a ten-minute appointment.' },
-      { t: 'note', v: 'Sources: NHS, ACOG' },
-    ],
-  },
   {
     id: 'phases', icon: '◍', summary: 'Menstrual, follicular, ovulation, luteal — what each does',
     cat: 'cycle',
@@ -173,209 +125,27 @@ ARTICLES.push(
       { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
     ],
   },
-  {
-    id: 'pcos', icon: '⬡', summary: 'What it affects, and how it is actually diagnosed',
-    cat: 'conditions',
-    title: 'PCOS',
-    read: '4 min',
-    body: [
-      { t: 'warn', v: 'Lunara cannot tell you whether you have PCOS. Only a healthcare professional can diagnose it, using examination and tests. The symptoms below have many possible causes.' },
-      { t: 'p', v: 'Polycystic ovary syndrome is a common hormonal condition. Estimates vary, but it is often cited as affecting somewhere around 1 in 10 people of reproductive age.' },
-      { t: 'h', v: 'What it can affect' },
-      { t: 'list', v: ['Ovulation', 'Menstrual cycles', 'Androgen levels', 'How the body handles insulin and metabolism'] },
-      { t: 'h', v: 'Symptoms associated with it' },
-      { t: 'list', v: [
-        'Irregular or infrequent periods',
-        'Acne',
-        'Increased facial or body hair',
-        'Thinning hair on the scalp',
-        'Difficulty ovulating, which can affect fertility',
-        'Weight changes, particularly difficulty losing weight',
-      ]},
-      { t: 'p', v: 'None of these on its own indicates PCOS. Many are common and have unrelated causes.' },
-      { t: 'h', v: 'How it is actually diagnosed' },
-      { t: 'p', v: 'Doctors generally look for at least two of: irregular ovulation, raised androgens on blood tests or by examination, and a particular appearance on ovarian ultrasound. Other conditions have to be ruled out first, including thyroid problems.' },
-      { t: 'h', v: 'If you are concerned' },
-      { t: 'p', v: 'Bring tracked cycle data to an appointment. Irregular cycles recorded across several months are useful evidence. PCOS is manageable, and getting an answer tends to be easier than living with the uncertainty.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'endo', icon: '❋', summary: 'Why diagnosis takes years, and what to ask for',
-    cat: 'conditions',
-    title: 'Endometriosis',
-    read: '3 min',
-    body: [
-      { t: 'warn', v: 'Lunara cannot diagnose endometriosis. Diagnosis usually requires specialist assessment.' },
-      { t: 'p', v: 'Endometriosis is a condition where tissue similar to the uterine lining grows outside the uterus. It affects roughly 1 in 10 people of reproductive age.' },
-      { t: 'h', v: 'Symptoms associated with it' },
-      { t: 'list', v: [
-        'Severe period pain that interferes with daily life',
-        'Chronic pelvic pain, including outside your period',
-        'Pain during or after sex',
-        'Pain with bowel movements or urination, often worse during a period',
-        'Heavy bleeding',
-        'Fatigue',
-        'Difficulty getting pregnant',
-      ]},
-      { t: 'h', v: 'Worth knowing' },
-      { t: 'p', v: 'Diagnosis is often delayed by years, partly because severe period pain gets normalised. Pain that stops you functioning is not something to push through, and it is reasonable to ask specifically about endometriosis.' },
-      { t: 'p', v: 'The severity of symptoms does not necessarily match how extensive the condition is. Significant pain deserves attention regardless.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'heavy', icon: '▼', summary: 'Signs it is too heavy, and the anaemia link',
-    cat: 'conditions',
-    title: 'Heavy bleeding and anaemia',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Heavy menstrual bleeding is common and treatable, and often gets dismissed as just how someone is built.' },
-      { t: 'h', v: 'Signs bleeding may be heavy' },
-      { t: 'list', v: [
-        'Soaking through a pad or tampon every hour for several consecutive hours',
-        'Needing to change protection during the night',
-        'Needing double protection',
-        'Passing clots larger than a 10p coin',
-        'Bleeding beyond seven days',
-        'Planning your life around your period',
-      ]},
-      { t: 'h', v: 'Why it matters' },
-      { t: 'p', v: 'Ongoing heavy bleeding can lead to iron deficiency anaemia. Signs include unusual tiredness, breathlessness, pale skin, dizziness, and sometimes cravings for non-food items like ice.' },
-      { t: 'p', v: 'A simple blood test can check for it, and it is straightforward to treat once identified.' },
-      { t: 'h', v: 'Possible causes' },
-      { t: 'p', v: 'Fibroids, adenomyosis, polyps, hormonal imbalances, thyroid conditions, certain contraceptives, and bleeding disorders. Many have effective treatments.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'other-conditions', icon: '⬢', summary: 'Three common causes of cycle changes',
-    cat: 'conditions',
-    title: 'Fibroids, adenomyosis and thyroid',
-    read: '3 min',
-    body: [
-      { t: 'warn', v: 'These summaries are for orientation only. Diagnosis requires a healthcare professional.' },
-      { t: 'h', v: 'Fibroids' },
-      { t: 'p', v: 'Non-cancerous growths in or on the uterus. Very common, and often symptomless. When they do cause symptoms these can include heavy bleeding, pelvic pressure, back pain, and needing to urinate frequently.' },
-      { t: 'h', v: 'Adenomyosis' },
-      { t: 'p', v: 'Tissue similar to the uterine lining grows into the muscular wall of the uterus. Associated with heavy, painful periods and a feeling of pelvic heaviness or an enlarged uterus.' },
-      { t: 'h', v: 'Thyroid conditions' },
-      { t: 'p', v: 'Both an underactive and an overactive thyroid can change cycles. An underactive thyroid is often associated with heavier or more frequent periods; an overactive one with lighter or absent periods. Thyroid function is usually checked early when investigating cycle changes, since a blood test is simple and treatment is effective.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-);
+  );
 
 CATEGORIES.push(
-  { id: 'contraception', title: 'Birth control', blurb: 'How each method works, and what it does to your cycle', accent: 'slate' },
-  { id: 'fertility', title: 'Fertility', blurb: 'Conception, timing, and what the numbers mean', accent: 'sage' },
-);
+  );
 
 ARTICLES.push(
-  {
-    id: 'bc-overview', icon: '⊘', summary: 'Every method, with real-world effectiveness',
-    cat: 'contraception',
-    title: 'The methods, compared',
-    read: '5 min',
-    body: [
-      { t: 'warn', v: 'General information only. Which method suits you depends on your health history, and that conversation belongs with a doctor or pharmacist.' },
-      { t: 'p', v: 'Effectiveness is usually quoted two ways. Perfect use is the laboratory figure. Typical use accounts for real life — a missed pill, a late appointment. Typical use is the number that matters.' },
-      { t: 'h', v: 'Combined pill' },
-      { t: 'p', v: 'Contains oestrogen and progestogen. Typically around 93% effective with typical use. The bleed during the placebo week is a withdrawal bleed, not a real period — no ovulation happened. Often makes bleeding lighter and more predictable. Not suitable for everyone, including some people with migraine with aura or a history of blood clots.' },
-      { t: 'h', v: 'Progestogen-only pill' },
-      { t: 'p', v: 'No oestrogen, so an option where the combined pill is not. Similar typical-use effectiveness. Bleeding patterns vary widely — some people stop bleeding entirely, others spot irregularly. Timing matters more with some versions.' },
-      { t: 'h', v: 'Hormonal IUD' },
-      { t: 'p', v: 'A small device placed in the uterus, releasing progestogen locally. Over 99% effective, and lasts between three and eight years depending on type. Frequently makes periods much lighter or stops them. Often used specifically to treat heavy bleeding.' },
-      { t: 'h', v: 'Copper IUD' },
-      { t: 'p', v: 'Hormone-free. Over 99% effective, lasting five to ten years. Your natural cycle continues, so you still ovulate and still get periods. Can make periods heavier and more crampy, especially in the first months.' },
-      { t: 'h', v: 'Implant' },
-      { t: 'p', v: 'A small rod under the skin of the upper arm, releasing progestogen. Over 99% effective for around three years. Bleeding is often unpredictable — that is the most common reason people have it removed.' },
-      { t: 'h', v: 'Injection' },
-      { t: 'p', v: 'Progestogen given every 8 to 13 weeks. Around 96% effective with typical use. Often stops periods after the first year. Return to fertility can take up to a year after stopping, which matters if you are planning ahead.' },
-      { t: 'h', v: 'Condoms' },
-      { t: 'p', v: 'Around 87% effective with typical use. The only method that also reduces the risk of sexually transmitted infections, which is a significant advantage nothing else offers.' },
-      { t: 'h', v: 'Fertility awareness methods' },
-      { t: 'p', v: 'Tracking temperature, cervical mucus and cycle length to identify fertile days. Effectiveness varies enormously — from around 77% to 98% — depending on the method and how rigorously it is followed. Requires daily measurement and training.' },
-      { t: 'warn', v: 'Lunara is a calendar app. It cannot detect ovulation and must not be used as contraception. Calendar prediction alone is among the least reliable approaches.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'bc-cycle', icon: '◑', summary: 'Why the placebo bleed is not a period',
-    cat: 'contraception',
-    title: 'What birth control does to your cycle',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Most hormonal contraception works by stopping ovulation. If you are not ovulating, you are not having a menstrual cycle in the usual sense.' },
-      { t: 'h', v: 'The placebo week bleed' },
-      { t: 'p', v: 'On the combined pill, bleeding during the break is a withdrawal bleed caused by the drop in hormones. It is not the same event as a period, and it is not medically necessary. Many people now skip it with a doctor\'s guidance.' },
-      { t: 'h', v: 'Irregular bleeding' },
-      { t: 'p', v: 'Spotting is common in the first three to six months on a new method, particularly with implants and progestogen-only options. It often settles. If it persists or is heavy, that is worth reviewing rather than enduring.' },
-      { t: 'h', v: 'No bleeding at all' },
-      { t: 'p', v: 'With hormonal IUDs, injections and some pills, periods stopping is a normal, expected effect. It is not a sign that something is building up inside you.' },
-      { t: 'h', v: 'Tracking while on contraception' },
-      { t: 'p', v: 'Lunara can still record bleeding, symptoms and moods, which is useful for spotting side effects. But cycle-length averages and ovulation estimates do not apply — there is no natural cycle to measure.' },
-      { t: 'h', v: 'Coming off' },
-      { t: 'p', v: 'Cycles often take a few months to settle after stopping. The injection is the exception and can take considerably longer. If periods have not returned within three months, that is worth checking.' },
-      { t: 'note', v: 'Sources: ACOG, NHS' },
-    ],
-  },
-  {
-    id: 'fertile-window', icon: '◐', summary: 'Six days, and why calendars miss them',
-    cat: 'fertility',
-    title: 'The fertile window',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Conception is only possible across a narrow stretch of each cycle, though the window is wider than the egg\'s own lifespan.' },
-      { t: 'h', v: 'The arithmetic' },
-      { t: 'list', v: [
-        'An egg survives roughly 12 to 24 hours after release',
-        'Sperm can survive up to five days in the right cervical mucus',
-        'So the fertile window is about six days: the five before ovulation, plus the day itself',
-        'The highest chance is in the two days before ovulation',
-      ]},
-      { t: 'h', v: 'Why calendars are unreliable for this' },
-      { t: 'p', v: 'Ovulation moves. Stress, illness, travel and poor sleep can all shift it by days. A calendar estimate is a guess from your past, not a measurement of this month.' },
-      { t: 'h', v: 'What actually detects ovulation' },
-      { t: 'list', v: [
-        'Ovulation predictor kits, which detect the LH surge 24 to 36 hours beforehand',
-        'Basal body temperature, which rises slightly after ovulation — confirming it happened, not predicting it',
-        'Cervical mucus changes, becoming clear and stretchy near ovulation',
-        'Ultrasound monitoring, in a clinical setting',
-      ]},
-      { t: 'warn', v: 'Lunara estimates ovulation from cycle history. It cannot detect it and must not be relied on to prevent or achieve pregnancy.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'trying', icon: '✿', summary: 'Timelines, what helps, and when to ask',
-    cat: 'fertility',
-    title: 'If you are trying to conceive',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Around 80% of couples conceive within a year of trying, and roughly half within six months. Taking a few months is normal, not a warning sign.' },
-      { t: 'h', v: 'What tends to help' },
-      { t: 'list', v: [
-        'Regular sex through the fertile window, every one to two days',
-        'Folic acid before conception and through early pregnancy',
-        'Stopping smoking, and limiting alcohol',
-        'Both partners — around a third of difficulties involve male factors',
-      ]},
-      { t: 'h', v: 'When to seek advice' },
-      { t: 'list', v: [
-        'After 12 months of trying, if you are under 35',
-        'After 6 months, if you are 35 or over',
-        'Sooner if cycles are irregular or absent, or if there is known endometriosis, PCOS, or previous pelvic surgery',
-      ]},
-      { t: 'h', v: 'On tracking' },
-      { t: 'p', v: 'A record of your cycles is genuinely useful at that appointment. Bring it. It is more reliable than recalling months of dates under pressure.' },
-      { t: 'p', v: 'Worth saying plainly: fertility apps can make trying feel like a performance review. Your cycle data is information, not a verdict on you.' },
-      { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-  {
+  );
+
+CATEGORIES.push(
+  );
+
+ARTICLES.push(
+  );
+
+ARTICLES.push(
+  );
+
+ARTICLES.push(
+{
     id: 'hormones', icon: '≋', summary: 'Oestrogen, progesterone, FSH and LH',
-    cat: 'fertility',
+    cat: 'cycle',
     title: 'The four hormones that run your cycle',
     read: '3 min',
     body: [
@@ -391,151 +161,6 @@ ARTICLES.push(
       { t: 'h', v: 'Why this matters' },
       { t: 'p', v: 'Most of what people experience as unpredictable moods or energy across a month tracks these four curves. It is not imagined and it is not weakness.' },
       { t: 'note', v: 'Sources: ACOG, NHS, Mayo Clinic' },
-    ],
-  },
-);
-
-CATEGORIES.push(
-  { id: 'menopause', title: 'Perimenopause', blurb: 'The years before periods stop', accent: 'blush' },
-);
-
-ARTICLES.push(
-  {
-    id: 'perimenopause', icon: '☽', summary: 'The years before periods stop',
-    cat: 'menopause',
-    title: 'What perimenopause actually is',
-    read: '4 min',
-    body: [
-      { t: 'p', v: 'Perimenopause is the transition before periods stop for good. It typically begins in the mid-forties, though it can start in the late thirties, and lasts on average around four years — sometimes closer to ten.' },
-      { t: 'p', v: 'Menopause itself is a single point: twelve consecutive months without a period. Everything before that is perimenopause. Everything after is postmenopause.' },
-      { t: 'h', v: 'What changes first' },
-      { t: 'p', v: 'Usually cycle length. Oestrogen does not decline smoothly — it fluctuates, sometimes wildly. Cycles may shorten before they lengthen, and skipped periods become more common as it progresses.' },
-      { t: 'h', v: 'Commonly reported' },
-      { t: 'list', v: [
-        'Irregular cycles, shorter or longer than your normal',
-        'Heavier or lighter bleeding than usual',
-        'Hot flushes and night sweats',
-        'Disrupted sleep, often waking at 3 or 4am',
-        'Mood changes, anxiety, or a shorter fuse',
-        'Brain fog and word-finding difficulty',
-        'Vaginal dryness, and discomfort during sex',
-        'Joint aches',
-        'Changes in libido',
-      ]},
-      { t: 'h', v: 'The part that catches people out' },
-      { t: 'p', v: 'Many of these are not obviously hormonal. Anxiety, insomnia and joint pain get attributed to stress or ageing for years before anyone connects them to perimenopause. If you are in your forties and several of these arrived together, the timing is worth mentioning.' },
-      { t: 'h', v: 'Pregnancy is still possible' },
-      { t: 'p', v: 'Ovulation becomes erratic but does not stop. Contraception is still needed until twelve months without a period, or twenty-four months if you are under 50.' },
-      { t: 'h', v: 'Why tracking helps here' },
-      { t: 'p', v: 'A record of cycle lengths and symptoms across several months is the most useful thing you can bring to that appointment. Perimenopause is diagnosed largely on pattern and symptoms, not a single blood test — hormone levels fluctuate too much to be conclusive.' },
-      { t: 'note', v: 'Sources: NHS, ACOG, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'meno-help', icon: '✚', summary: 'HRT, alternatives, and red flags',
-    cat: 'menopause',
-    title: 'What helps, and when to get help',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Perimenopausal symptoms are treatable. A great many people endure them for years believing nothing can be done.' },
-      { t: 'h', v: 'Worth discussing with a doctor' },
-      { t: 'list', v: [
-        'HRT, which replaces declining oestrogen and is the most effective treatment for hot flushes and night sweats',
-        'Vaginal oestrogen for dryness, which works locally and is a separate decision from systemic HRT',
-        'Non-hormonal options where HRT is not suitable',
-        'Treatment for heavy bleeding, which is common and manageable',
-      ]},
-      { t: 'h', v: 'Everyday things that may ease symptoms' },
-      { t: 'list', v: [
-        'Layered clothing and a cooler bedroom for night sweats',
-        'Regular strength training, which protects bone density as oestrogen falls',
-        'Limiting alcohol and caffeine, both of which can worsen flushes and sleep',
-        'A consistent sleep schedule',
-      ]},
-      { t: 'h', v: 'See a doctor promptly if' },
-      { t: 'list', v: [
-        'You bleed after twelve months without a period',
-        'Bleeding is unusually heavy or prolonged',
-        'You bleed between periods or after sex',
-        'Symptoms are significantly affecting your work, relationships or mood',
-      ]},
-      { t: 'p', v: 'Postmenopausal bleeding always needs investigating. It is usually not serious, but it is never something to wait out.' },
-      { t: 'note', v: 'Sources: NHS, ACOG, Mayo Clinic' },
-    ],
-  },
-);
-
-ARTICLES.push(
-  {
-    id: 'meno-stages', icon: '◓', summary: 'Early, late, menopause, after',
-    cat: 'menopause',
-    title: 'The stages, and where you might be',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'The transition is usually described in stages. They overlap, and nobody moves through them tidily, but knowing the shape helps make sense of what is happening.' },
-      { t: 'h', v: 'Early perimenopause' },
-      { t: 'p', v: 'Cycles are still fairly regular but starting to vary — a week shorter here, a few days longer there. Oestrogen fluctuates rather than falls. This stage is frequently missed because periods still arrive.' },
-      { t: 'p', v: 'Sleep disruption, anxiety and a shorter temper often show up here, before anything obviously menstrual changes.' },
-      { t: 'h', v: 'Late perimenopause' },
-      { t: 'p', v: 'Cycles become clearly irregular and skipped periods start. Gaps of 60 days or more are common. Hot flushes and night sweats are more likely in this stage. It typically lasts one to three years.' },
-      { t: 'h', v: 'Menopause' },
-      { t: 'p', v: 'A single point, identified only in hindsight: twelve consecutive months with no period. The average age is 51, with a normal range of roughly 45 to 55.' },
-      { t: 'h', v: 'Postmenopause' },
-      { t: 'p', v: 'Everything afterwards. Hot flushes usually ease over several years, though for some they persist longer. Lower oestrogen brings longer-term considerations for bone and heart health, which is worth a conversation with a doctor rather than something to worry about alone.' },
-      { t: 'h', v: 'Early menopause' },
-      { t: 'p', v: 'Before 45 is called early menopause; before 40 is premature ovarian insufficiency, affecting around 1 in 100 people. It can follow surgery, chemotherapy or radiotherapy, or happen without any identifiable cause. It warrants medical follow-up, since longer exposure to low oestrogen carries different health considerations.' },
-      { t: 'note', v: 'Sources: NHS, ACOG, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'meno-mind', icon: '◌', summary: 'Brain fog is real and usually improves',
-    cat: 'menopause',
-    title: 'Mood, sleep and brain fog',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'The psychological symptoms are the ones most often dismissed, by doctors and by the people experiencing them. They are real, they are physiological, and they are treatable.' },
-      { t: 'h', v: 'Mood' },
-      { t: 'p', v: 'Fluctuating oestrogen affects serotonin. Anxiety, irritability and low mood are common, and they can appear years before any cycle change. Existing depression or anxiety may worsen.' },
-      { t: 'p', v: 'People with a history of PMS or postnatal depression appear to be more sensitive to these shifts. If that is you, it is worth knowing in advance rather than being blindsided.' },
-      { t: 'h', v: 'Sleep' },
-      { t: 'p', v: 'Waking at 3 or 4am and not getting back to sleep is one of the most commonly reported symptoms. Night sweats explain some of it, but not all — falling progesterone, which has a mildly sedating effect, plays a part too.' },
-      { t: 'p', v: 'The knock-on matters: poor sleep worsens mood, concentration and hot flushes, which then worsen sleep. Breaking that loop often helps more than treating any single symptom.' },
-      { t: 'h', v: 'Brain fog' },
-      { t: 'p', v: 'Word-finding difficulty, losing your thread, forgetting names. Studies do find measurable changes in verbal memory during the transition. For most people it improves after menopause rather than continuing to decline.' },
-      { t: 'p', v: 'This frightens people, often more than the physical symptoms, because it gets mistaken for early dementia. It usually is not.' },
-      { t: 'h', v: 'Worth saying' },
-      { t: 'p', v: 'If you feel like you are losing yourself, that is a recognised experience of this transition and not a personal failing. It is also a legitimate reason to seek help, not something to push through quietly.' },
-      { t: 'note', v: 'Sources: NHS, ACOG, Mayo Clinic' },
-    ],
-  },
-  {
-    id: 'meno-appointment', icon: '✎', summary: 'What to bring, and what to ask',
-    cat: 'menopause',
-    title: 'Getting a useful appointment',
-    read: '3 min',
-    body: [
-      { t: 'p', v: 'Perimenopause is under-diagnosed. Symptoms get attributed to stress, ageing, or treated one at a time by different specialists. Going in prepared changes the odds considerably.' },
-      { t: 'h', v: 'What to bring' },
-      { t: 'list', v: [
-        'Cycle dates for the last several months, including any skipped periods',
-        'A symptom list with how often and how severe',
-        'What it is stopping you doing — missed work, avoided situations, broken sleep',
-        'Your age and any family history of early menopause',
-        'Current medications and health conditions',
-      ]},
-      { t: 'h', v: 'On blood tests' },
-      { t: 'p', v: 'For most people over 45, perimenopause is diagnosed on symptoms and cycle pattern. Hormone levels swing so much day to day that a single FSH test is often unhelpful and can be falsely reassuring. Testing is more relevant under 45, or where the picture is unclear.' },
-      { t: 'p', v: 'If you are told your bloods are normal and therefore nothing is wrong, it is reasonable to ask whether symptoms and cycle history have been taken into account.' },
-      { t: 'h', v: 'Questions worth asking' },
-      { t: 'list', v: [
-        'Could these symptoms be perimenopausal?',
-        'Am I a candidate for HRT, and what are the risks and benefits for me specifically?',
-        'What are the options if HRT is not suitable?',
-        'What can be done about the bleeding, or the sleep, on its own?',
-        'When should I come back if this does not improve?',
-      ]},
-      { t: 'p', v: 'You can request a second opinion, or ask to see someone with a specialist interest in menopause. Being dismissed once is common and is not the end of the matter.' },
-      { t: 'note', v: 'Sources: NHS, ACOG, Mayo Clinic' },
     ],
   },
 );
